@@ -4,6 +4,13 @@ Know what's in your kitchen and use it before it goes bad.
 
 **Live app:** https://pantrypal-team5.vercel.app
 
+<p>
+  <img src="docs/screenshots/scan.png" width="180" alt="Scanning a receipt" />
+  <img src="docs/screenshots/review.png" width="180" alt="Reviewing scanned items" />
+  <img src="docs/screenshots/home.png" width="180" alt="Home with items expiring soon" />
+  <img src="docs/screenshots/swaps.png" width="180" alt="Recipe with swap ideas" />
+</p>
+
 PantryPal is a web app that keeps track of your groceries and when they expire. Snap a photo of your receipt, and the app adds every item with how long it lasts. Then it suggests recipes that use the food that's about to go bad first.
 
 Built by a 3-person team over 3 sprints using Agile/Scrum for CS 491 at Pace University (Fall 2026).
@@ -17,6 +24,8 @@ Built by a 3-person team over 3 sprints using Agile/Scrum for CS 491 at Pace Uni
 - **Ingredient swaps:** AI suggests something you already have when a recipe needs an item you don't
 - **Shopping list:** add missing items in one tap
 - **Works on phone and laptop**
+
+<img src="docs/screenshots/desktop.png" width="720" alt="PantryPal on a laptop" />
 
 ## Tech stack
 
